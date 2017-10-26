@@ -70,18 +70,22 @@ Example: Each time the character collects a coin the UI is updated like this.
    - Level state (Example: coins that were collected and should not appear again when loading the game)
    - Session state (game storage information) `Example: How many coins were collected, etc, etc`
    - Event can be trigger by a button or a checkpoint trigger zone (invisible) or by an in-game action.. etc
-8. [TODO]
+8. At least 1 gameplay GameObject prefab that is instantiated from scripting multiple times in the game
+   - It's almost impossible to create a proper game without using this :)
+   - <code>Example: Bullets from a gun, various props that appear after an event is performed (and are not pre-instantiated by the scene)</code>
+
+9. Have proper collisions (depens on the game implemented) 
 
 ## UI
 1. Main Menu scene
    - background music
    - background image
-   - the menu described in [Scenes](#Scenes)
+   - the menu described in [Scenes](#scenes)
 
 2. Gameplay overlay
    - shows basic gameplay information <code> Example: number of coins </code>
    - updated while performing various actions in the game <code> Example: Collect coin -> update screen </code>
-   - static and dynamic UI [See Gameplay section](#Gameplay)
+   - static and dynamic UI [See Gameplay section](#gameplay)
 
 3. In game menu
    - toggleable by pressing ESC
@@ -113,9 +117,7 @@ Example: Each time the character collects a coin the UI is updated like this.
 
 ## General
 * Follow the design principles presented during the live sessions
-* Natural loading between scenes using Asynchronous Loading
 * Use **delegated** and events for communication between various subsystem
-
 
 # Grading criteria
 
