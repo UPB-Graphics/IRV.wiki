@@ -42,7 +42,7 @@ Implement a basic 3D game (prototype) in Unity!
    * Lives across scene loading
  * Will initialize and call the appropriate managers that load the whole game state
 
-## Gameplay
+## Gameplay (3p)
 
 1. Implement the basic theme defined
    * If you need to collect coins then you should be able to do that
@@ -76,7 +76,7 @@ Example: Each time the character collects a coin the UI is updated like this.
 
 9. Have proper collisions (depens on the game implemented) 
 
-## UI
+## UI (3p)
 1. Main Menu scene
    - background music
    - background image
@@ -96,7 +96,7 @@ Example: Each time the character collects a coin the UI is updated like this.
      -**Exit to Main Menu** button
      - When selected a confirmation dialog should apear
 
-## Audio
+## Audio (1p)
   * Audio must be separated into 3 audio channels (Music, Voice, SFX)
     * All sounds should use one of those 3 channels and should be affected
     * Changing the volume from the settings should affect the playback volume for each channel accordingly
@@ -104,13 +104,13 @@ Example: Each time the character collects a coin the UI is updated like this.
     * plays in loop when finished
     * can be different each time a scene is loaded (not-required)
 
-## Scene management
+## Scene management (1p)
  * At least 2 different gameplay scenes (not a copy-paste of the initial one) 
  * Loading between scenes should be done in a non-blocking way (asynchronous loading)
    * a way of observing the loading status (can be something in the game-world or on the screen)
      * loading-bar, game prop that shows the loading status, , 
 
-## Game data
+## Game data (1p)
 * Game data should be saved in a file on the PC (not `PlayerPrefs`)
   * you can use whatever file format you want
   * XML(recommended for beginners), JSON, SQLite, Flatbuffers, etc
@@ -121,12 +121,11 @@ Example: Each time the character collects a coin the UI is updated like this.
 
 # Grading criteria
 
-`With some programming knowledge all the features requested by the project can be implemented by a high school student`
+`With some programming knowledge all the features required by the project can be implemented by a high school student`
 
 That being said, there's almost no reason not to be able to implement everything that was requested.  
 All requirement can be implemented in a many ways, starting from an extremely basic scenario up to a very complex system. It up to each individual to decide how awesome the end result will be.
 
-* There is no detailed grading criteria (with exact point distribution)
 ## Projects will be presented to the teaching assistant at a certain date (towards the end of the semester) 
 
 ## Main grading criteria
