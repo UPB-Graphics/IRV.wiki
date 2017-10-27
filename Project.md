@@ -4,7 +4,7 @@ Implement a basic 3D game (prototype) in Unity!
 
 # Pre-Requirement
 * The project must be hosted on a versioning platform (private or public)
-  * you can use SVN, Git or Mercurial
+  * you can use SVN, Git, GitLab or Mercurial
   * can use any free available platform like: Github, Bitbucket
   * private projects can only be hosted on Github or Bitbucket
      * for private projects you need to give access to the assistant
